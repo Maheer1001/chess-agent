@@ -101,7 +101,7 @@ Each agent gets a fresh copy of `agent.py`, so no state carries over between gam
 
 ## Results
 
-The agent played 20 games per opponent per colour (160 games in total), with 0.5 s per move, alternating `sample0` and `sample1`. Wins, draws and losses are from the agent's side.
+The agent played 20 games per opponent per colour (80 games in total), with 0.5 s per move, alternating `sample0` and `sample1`. Wins, draws and losses are from the agent's side.
 
 | Opponent | Agent plays | W / D / L | Avg depth | Nodes/s |
 |---|---|---:|---:|---:|
